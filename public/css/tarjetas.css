@@ -1,0 +1,68 @@
+*{
+    color: #fff;
+}
+
+.card {
+    color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease-in-out;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.card p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* Contenedor del icono */
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.2); /* Fondo semitransparente o cambia a sólido */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-circle i {
+    font-size: 2rem;
+    color: #fff; /* Siempre visible */
+}
+
+/* Colores específicos */
+.card-client {
+    background: linear-gradient(135deg, #28a745, #218838); /* Verde */
+}
+
+.card-report {
+    background: linear-gradient(135deg, #007bff, #0056b3); /* Azul */
+}
+
+.card-warranty {
+    background: linear-gradient(135deg, #ffc107, #e0a800); /* Amarillo */
+    color: #212529; /* Contraste */
+}
+
+.card-visit {
+    background: linear-gradient(135deg, #fd7e14, #e8590c); /* Anaranjado */
+}

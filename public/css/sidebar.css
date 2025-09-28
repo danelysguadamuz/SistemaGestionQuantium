@@ -1,0 +1,41 @@
+.sidebar {
+  overflow: visible !important; /* permite que el contenido del user panel no se corte */
+  padding-top: 20px; /* espacio superior */
+}
+
+.user-panel {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+}
+
+.user-panel .image img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.user-panel .info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 10px;
+}
+
+.user-panel .info p {
+  margin: 0;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.user-panel .info a {
+  font-size: 0.85rem;
+  color: #00a65a; /* verde "online" */
+  white-space: nowrap;
+}
+
+/* Opcional: evita que se tape por el menú */
+.main-sidebar {
+  z-index: 1000;
+}
